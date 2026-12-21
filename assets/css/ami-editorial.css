@@ -441,9 +441,9 @@ body.ami-site .ami-home .ami-hero {
 /* Keep the figure and citation aligned even when the venue or title wraps. */
 .ami-site .publications .ami-pub-entry {
   display: grid;
-  grid-template-columns: clamp(5.5rem, 24%, 10rem) minmax(0, 1fr);
+  grid-template-columns: clamp(5.5rem, 24%, 9.5rem) minmax(0, 1fr);
   align-items: start;
-  gap: clamp(0.6rem, 2vw, 1.5rem);
+  gap: clamp(0.6rem, 2vw, 1rem);
 }
 .ami-site .publications .ami-pub-entry--text {
   grid-template-columns: minmax(0, 1fr);
@@ -462,10 +462,25 @@ body.ami-site .ami-home .ami-hero {
   display: block;
   width: 100%;
   height: auto;
-  margin-top: 0.5rem;
+  aspect-ratio: 5 / 3;
+  object-fit: contain;
+  background: white;
+  margin-top: 1rem;
 }
 .ami-site .publications .ami-pub-media small {
   display: block;
   margin-top: 0.35rem;
   line-height: 1.35;
 }
+
+.ami-site .publications .ami-pub-entry .ami-pub-media {
+  padding: 0;
+  margin: 0;
+}
+.ami-site .publications .ami-pub-media .badge {
+  background-color: #19558a;
+  color: white;
+  margin: .2rem 0 0;
+}
+.ami-site .publications .ami-pub-citation .title { font-weight: 700; }
+.ami-site .publications .ami-pub-citation p { margin: 0 0 1rem; }

@@ -16,7 +16,8 @@ search_keywords: 磁性存储器件 自旋电子学
     <div class="member-info">
       <h1>张杨</h1>
       <p><strong>2026级直博生</strong></p>
-      <p>科技楼北315</p>
+      <p>科技楼N315</p>
+      <p>邮箱：<a href="mailto:D202670140@hust.edu.cn">D202670140@hust.edu.cn</a></p>
     </div>
   </div>
 

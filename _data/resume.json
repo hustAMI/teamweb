@@ -1,13 +1,13 @@
 {
   "basics": {
     "单位": "华中科技大学物理学院、集成电路学院",
-    "职位": "教授、博士生导师、硕士生导师",
+    "职位": "教授、博士生导师",
     "学历": "研究生(博士)毕业",
     "学位": "理学博士学位",
     "学科": "微电子学与固体电子学、物理电子学、凝聚态物理",
     "image": "/assets/img/members/prof_pic.jpg",
+    "办公地址": "科技楼N405",
     "邮箱": "kmcai@hust.edu.cn",
-    "办公地址": "华中科技大学逸夫科技楼北405",
     "简介": "",
     "location": {
       "address": "2712 Broadway St",
@@ -91,6 +91,21 @@
   ],
  
   "publications": [
+    {"name":"Parallel writing of magnetic tunnel junctions by electrical control of interlayer magnetic coupling","publisher":"npj Spintronics","releaseDate":"2026-01-09","url":"https://doi.org/10.1038/s44306-025-00119-7","summary":"共同通讯作者"},
+    {
+      "name": "Influence of magnetic fields on the performance of spin-orbit torque magnetic random-access memory",
+      "publisher": "Acta Physica Sinica",
+      "releaseDate": "2026",
+      "url": "https://doi.org/10.7498/aps.75.20251720",
+      "summary": "通讯作者"
+    },
+    {
+      "name": "Spin-based magnetic random-access memory for high-performance computing",
+      "publisher": "National Science Review",
+      "releaseDate": "2024",
+      "url": "https://doi.org/10.1093/nsr/nwad272",
+      "summary": "第一作者、通讯作者。2023 年 10 月在线发表。"
+    },
     {
       "name": "Recent advances in spin-orbit torques: Moving towards device applications",
       "publisher": "Applied Physics Reviews 5, 031107 (2018)",

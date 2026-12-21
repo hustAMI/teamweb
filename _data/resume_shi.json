@@ -1,0 +1,45 @@
+{
+  "basics": {
+    "职位": "副教授",
+    "办公地址": "科技楼N417",
+    "邮箱": "shiguoyi@hust.edu.cn",
+    "image": "/assets/img/members/sgy-official.jpg"
+  },
+  "publications": [
+    {
+      "name": "Field-Free Manipulation of Two-Dimensional Ferromagnet CrTe₂ by Spin–Orbit Torques",
+      "publisher": "Nano Letters 24, 7302–7310 (2024)",
+      "releaseDate": "2024-06-10",
+      "url": "https://doi.org/10.1021/acs.nanolett.4c01366",
+      "summary": "共同第一作者"
+    },
+    {
+      "name": "Room-Temperature Switching of Perpendicular Magnetization by Magnon Torques",
+      "publisher": "Physical Review Applied 19, 034039 (2023)",
+      "releaseDate": "2023-03-13",
+      "url": "https://doi.org/10.1103/PhysRevApplied.19.034039",
+      "summary": "共同第一作者"
+    },
+    {
+      "name": "Composition dependence of spin–orbit torques in PtRh/ferromagnet heterostructures",
+      "publisher": "APL Materials 9, 041105 (2021)",
+      "releaseDate": "2021-04-01",
+      "url": "https://doi.org/10.1063/5.0046766",
+      "summary": "第一作者"
+    },
+    {
+      "name": "Spin–orbit torque switching in MgO/CoFeB/Ta/CoFeB/MgO heterostructures with a critical current density of 10⁵ A/cm²",
+      "publisher": "Japanese Journal of Applied Physics 56, 100303 (2017)",
+      "releaseDate": "2017-09-05",
+      "url": "https://doi.org/10.7567/JJAP.56.100303",
+      "summary": "第一作者"
+    },
+    {
+      "name": "Spin-orbit torque in MgO/CoFeB/Ta/CoFeB/MgO symmetric structure with interlayer antiferromagnetic coupling",
+      "publisher": "Physical Review B 95, 104435 (2017)",
+      "releaseDate": "2017-03-28",
+      "url": "https://doi.org/10.1103/PhysRevB.95.104435",
+      "summary": "第一作者"
+    }
+  ]
+}

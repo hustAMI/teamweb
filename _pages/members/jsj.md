@@ -15,7 +15,8 @@ nav: false
     <div class="member-info">
       <h1>蒋叔稷</h1>
       <p><strong>2025级硕士生</strong></p>
-      <p>科技楼北315</p>
+      <p>科技楼N315</p>
+      <p>邮箱：<a href="mailto:m202570207@hust.edu.cn">m202570207@hust.edu.cn</a></p>
     </div>
   </div>
 

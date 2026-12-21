@@ -15,7 +15,8 @@ nav: false
     <div class="member-info">
       <h1>刘嘉新</h1>
       <p><strong>2026级直博生</strong></p>
-      <p>科技楼北315</p>
+      <p>引力中心N418</p>
+      <p>邮箱：<a href="mailto:d202670088@hust.edu.cn">d202670088@hust.edu.cn</a></p>
     </div>
   </div>
 

@@ -12,7 +12,8 @@ search_keywords: 忆阻器 自旋忆阻器 器件 算法
     <div class="member-info">
       <h1>杨成成</h1>
       <p><strong>2026级硕士生</strong></p>
-      <p>科技楼北315</p>
+      <p>科技楼N315</p>
+      <p>邮箱：<a href="mailto:m202670261@hust.edu.cn">m202670261@hust.edu.cn</a></p>
     </div>
   </div>
   <hr>

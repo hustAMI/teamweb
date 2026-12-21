@@ -12,6 +12,8 @@ search_keywords: 磁性存储器件 自旋电子学
     <div class="member-info">
       <h1>张肖海</h1>
       <p><strong>2026级硕士生</strong></p>
+      <p>科技楼N315</p>
+      <p>邮箱：<a href="mailto:m202670256@hust.edu.cn">m202670256@hust.edu.cn</a></p>
 
     </div>
   </div>

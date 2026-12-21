@@ -15,7 +15,8 @@ nav: false
     <div class="member-info">
       <h1>吴帝桦</h1>
       <p><strong>2025级直博生</strong></p>
-      <p>科技楼北315</p>
+      <p>引力中心N418</p>
+      <p>邮箱：<a href="mailto:D202580119@hust.edu.cn">D202580119@hust.edu.cn</a></p>
     </div>
   </div>
 

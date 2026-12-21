@@ -437,3 +437,35 @@ body.ami-site .ami-home .ami-hero {
   .ami-pi-profile { grid-template-columns: minmax(0, 1fr); }
   .ami-pi-photo { width: min(100%, 10rem); }
 }
+
+/* Keep the figure and citation aligned even when the venue or title wraps. */
+.ami-site .publications .ami-pub-entry {
+  display: grid;
+  grid-template-columns: clamp(5.5rem, 24%, 10rem) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(0.6rem, 2vw, 1.5rem);
+}
+.ami-site .publications .ami-pub-entry--text {
+  grid-template-columns: minmax(0, 1fr);
+}
+.ami-site .publications .ami-pub-media,
+.ami-site .publications .ami-pub-citation {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.ami-site .publications .ami-pub-media .badge {
+  display: block;
+  white-space: normal;
+  line-height: 1.25;
+}
+.ami-site .publications .ami-pub-media .preview {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 0.5rem;
+}
+.ami-site .publications .ami-pub-media small {
+  display: block;
+  margin-top: 0.35rem;
+  line-height: 1.35;
+}

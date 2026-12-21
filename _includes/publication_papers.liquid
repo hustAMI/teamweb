@@ -1,0 +1,18 @@
+{% include publication_categories.liquid %}
+
+{% include bib_search.liquid %}
+
+<div class="publications" markdown="1">
+
+## 课题组成立以来
+
+{% bibliography -q @article[era=post] %}
+<hr>
+
+## 2023 年 6 月 · 课题组成立
+
+### 成立前相关成果
+
+{% bibliography -q @article[era=pre] %}
+
+</div>

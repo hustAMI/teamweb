@@ -20,6 +20,11 @@ groups:
 
   - title: 教师
     members:
+      - id: sgy
+        name: 石国懿
+        role: 副教授
+        image: sgy-official.jpg
+
       - id: Tianli-Jin
         name: 靳田丽
         name_en: Tianli Jin
@@ -71,7 +76,7 @@ groups:
       - id: gzb
         name: 高梓博
         role: 2026级直博生
-        image: gzb_small.jpg
+        image: gzb-portrait.jpg
 
       - id: zy
         name: 张杨
@@ -186,9 +191,11 @@ groups:
     <div class="lab-card lab-card-static">
   {% endif %}
 
+      {% if member.image %}
       <div class="lab-photo-box">
         <img src="{{ '/assets/img/members/' | append: member.image | relative_url }}" alt="" loading="lazy">
       </div>
+      {% endif %}
 
       <div class="lab-info">
         <div class="lab-name-cn">{{ member.name }}</div>

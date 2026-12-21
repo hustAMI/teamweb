@@ -1,0 +1,21 @@
+<nav aria-label="成果分类" class="mb-4">
+  <p class="d-flex flex-wrap">
+    {% assign categories = "论文:papers,专利:patents,会议:conferences" | split: "," %}
+    {% assign current_url = page.url %}
+    {% if current_url == "/publications/papers/" %}
+      {% assign current_url = "/publications/" %}
+    {% endif %}
+    {% for category in categories %}
+      {% assign parts = category | split: ":" %}
+      {% assign category_url = "/publications/" | append: parts[1] | append: "/" %}
+      {% if parts[1] == "papers" %}
+        {% assign category_url = "/publications/" %}
+      {% endif %}
+      {% if current_url == category_url %}
+        <span class="btn btn-sm btn-primary mr-2 mb-2" aria-current="page">{{ parts[0] }}</span>
+      {% else %}
+        <a class="btn btn-sm btn-outline-primary mr-2 mb-2" href="{{ category_url | relative_url }}">{{ parts[0] }}</a>
+      {% endif %}
+    {% endfor %}
+  </p>
+</nav>

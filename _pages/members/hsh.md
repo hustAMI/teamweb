@@ -15,7 +15,8 @@ nav: false
     <div class="member-info">
       <h1>侯绍华</h1>
       <p><strong>2025级博士生</strong></p>
-      <p>科技楼北315</p>
+      <p>科技楼N315</p>
+      <p>邮箱：<a href="mailto:D202580138@hust.edu.cn">D202580138@hust.edu.cn</a></p>
     </div>
   </div>
 

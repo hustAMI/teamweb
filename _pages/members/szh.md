@@ -15,7 +15,8 @@ nav: false
     <div class="member-info">
       <h1>宋仔豪</h1>
       <p><strong>2026级硕士生</strong></p>
-      <p>科技楼北315</p>
+      <p>科技楼N315</p>
+      <p>邮箱：<a href="mailto:m202671554@hust.edu.cn">m202671554@hust.edu.cn</a></p>
     </div>
   </div>
 

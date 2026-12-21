@@ -15,7 +15,8 @@ nav: false
     <div class="member-info">
       <h1>华俊茂</h1>
       <p><strong>硕士生</strong></p>
-      <p>科技楼北315</p>
+      <p>引力中心N418</p>
+      <p>邮箱：<a href="mailto:D202670094@hust.edu.cn">D202670094@hust.edu.cn</a></p>
     </div>
   </div>
 

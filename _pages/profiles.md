@@ -16,17 +16,22 @@ groups:
         note: 35岁以下科技创新35人
         email: 
         image: prof_pic.jpg
-        link: https://hustami.github.io/teamweb/cv/
+        link: /cv/
 
   - title: 教师
     members:
+      - id: sgy
+        name: 石国懿
+        role: 副教授
+        image: sgy-official.jpg
+
       - id: Tianli-Jin
         name: 靳田丽
         name_en: Tianli Jin
         role: 讲师
         email: 
         image: prof_jin_small.png
-        link: https://hustami.github.io/teamweb/cv2/
+        link: /cv2/
   
   - title: 博士后
     members:
@@ -65,17 +70,17 @@ groups:
 
       - id: ljx
         name: 刘嘉新
-        role: 2026级直博生（已推免录取）
+        role: 2026级直博生
         image: ljx_small.jpg
         
       - id: gzb
         name: 高梓博
-        role: 2026级直博生（已推免录取）
-        image: gzb_small.jpg
+        role: 2026级直博生
+        image: gzb-portrait.jpg
 
       - id: zy
         name: 张杨
-        role: 2026级直博生（已推免录取）
+        role: 2026级直博生
         image: zy_small.jpg
 
       
@@ -104,19 +109,29 @@ groups:
       
       - id: wbx
         name: 王炳轩
-        role: 2026级硕士生（已推免录取）
+        role: 2026级硕士生
         image: wbx_small.jpg
 
       - id: szh
         name: 宋仔豪
-        role: 2026级硕士生（已推免录取）
+        role: 2026级硕士生
         image: szh_small.jpg
 
       - id: lcy
         name: 李晨宇
-        role: 2026级硕士生（已推免录取）
+        role: 2026级硕士生
         image: lcy_small.jpg
 
+
+      - id: ycc
+        name: 杨成成
+        role: 2026级硕士生
+        image: ycc.jpg
+
+      - id: zxh
+        name: 张肖海
+        role: 2026级硕士生
+        image: zxh.png
 
   - title: 毕业生
     collapsible: true
@@ -136,16 +151,21 @@ groups:
 ---
 
 <div class="lab-members-page">
+<nav class="ami-people-index" aria-label="成员分组">
+{% for group in page.groups %}
+  <a href="#team-{{ forloop.index }}">{{ group.title }}</a>
+{% endfor %}
+</nav>
 
   {% for group in page.groups %}
 
     {% if group.collapsible %}
-    <details class="lab-section lab-collapsible-section">
+    <details id="team-{{ forloop.index }}" class="lab-section lab-collapsible-section">
       <summary class="lab-section-title lab-section-summary">
         {{ group.title }}
       </summary>
     {% else %}
-    <section class="lab-section">
+    <section id="team-{{ forloop.index }}" class="lab-section">
       <h2 class="lab-section-title">{{ group.title }}</h2>
     {% endif %}
 
@@ -160,7 +180,7 @@ groups:
   {% endif %}
 
   {% if member.link %}
-    {% assign card_url = member.link %}
+    {% assign card_url = member.link | relative_url %}
   {% else %}
     {% assign card_url = '/people/' | append: member.id | append: '/' | relative_url %}
   {% endif %}
@@ -171,9 +191,11 @@ groups:
     <div class="lab-card lab-card-static">
   {% endif %}
 
+      {% if member.image %}
       <div class="lab-photo-box">
-        <img src="{{ '/assets/img/members/' | append: member.image | relative_url }}" alt="{{ member.name }}">
+        <img src="{{ '/assets/img/members/' | append: member.image | relative_url }}" alt="" loading="lazy">
       </div>
+      {% endif %}
 
       <div class="lab-info">
         <div class="lab-name-cn">{{ member.name }}</div>

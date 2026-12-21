@@ -6,8 +6,8 @@
     "学位": "哲学博士学位",
     "学科": "微电子学与固体电子学、物理电子学、凝聚态物理",
     "image": "/assets/img/members/prof_jin.png",
+    "办公地址": "集成A308",
     "邮箱": "tljin@hust.edu.cn",
-    "办公地址": "华中科技大学光电大楼A区308",
     "简介": "",
     "location": {
       "address": "2712 Broadway St",
@@ -153,6 +153,43 @@
       "icon": "fa-solid fa-clipboard-check"
     }
   ],
+  "publications": [
+  {
+    "name": "Spin–Orbit-Torque-Driven Two-Terminal Giant Magnetoresistance Memristive Devices for In-Memory Computing",
+    "publisher": "ACS Applied Materials & Interfaces 17, 36203–36211 (2025)",
+    "releaseDate": "2025-06-09",
+    "url": "https://doi.org/10.1021/acsami.5c07283",
+    "summary": "共同第一作者、通讯作者"
+  },
+  {
+    "name": "Generation of high and bidirectional out-of-plane spin–orbit torque through vertical magnetization gradient",
+    "publisher": "Applied Physics Letters 126, 132401 (2025)",
+    "releaseDate": "2025-03-31",
+    "url": "https://doi.org/10.1063/5.0251658",
+    "summary": "第一作者、通讯作者"
+  },
+  {
+    "name": "Granular Magnetization Switching in Pt/Co/Ti Structure with HfOx Insertion for In-Memory Computing Applications",
+    "publisher": "Nano Letters 24, 5521–5528 (2024)",
+    "releaseDate": "2024",
+    "url": "https://doi.org/10.1021/acs.nanolett.4c00662",
+    "summary": "共同第一作者"
+  },
+  {
+    "name": "Efficient spin–orbit torque magnetization switching by reducing domain nucleation energy",
+    "publisher": "Journal of Magnetism and Magnetic Materials 562 (2022)",
+    "releaseDate": "2022-11-15",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0304885322006618",
+    "summary": "共同第一作者"
+  },
+  {
+    "name": "Spin Reflection-Induced Field-Free Magnetization Switching in Perpendicularly Magnetized MgO/Pt/Co Heterostructures",
+    "publisher": "ACS Applied Materials & Interfaces 14, 9781–9787 (2022)",
+    "releaseDate": "2022-02-11",
+    "url": "https://doi.org/10.1021/acsami.1c22061",
+    "summary": "第一作者"
+  }
+],
   "publications（省略）": [
     {
       "name": "Recent advances in spin-orbit torques: Moving towards device applications",

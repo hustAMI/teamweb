@@ -15,7 +15,8 @@ nav: false
     <div class="member-info">
       <h1>周钰卿</h1>
       <p><strong>博士后</strong></p>
-      <p>科技楼北315</p>
+      <p>引力中心N418</p>
+      <p>邮箱：<a href="mailto:2025510505@hust.edu.cn">2025510505@hust.edu.cn</a></p>
     </div>
   </div>
 
